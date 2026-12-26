@@ -1,15 +1,5 @@
-![Weijie-Cao · AI Coding × Automation](./banner.svg)
+## Weijie Cao
 
-## 你好，我是 Weijie-Cao 👋
+I'm a robotics engineer. I develop software for humanoid robots and wheeled mobile bases using ROS 2.
 
-我在探索怎样用 AI 写代码，把日常重复的操作做成能反复使用的小工具。
-
-**我想从一个简单的问题开始：这件事下次能不能一键完成？**
-
-| 方向 | 我想尝试的事 |
-| :--- | :--- |
-| AI 辅助编程 | 用自然语言描述需求，和 AI 一起写出原型，再用测试检查结果。 |
-| 日常自动化 | 从批量重命名开始，先预览文件名的变化，确认后再执行。 |
-| 开发工作流 | 把反复执行的检查交给 GitHub Actions，让每次提交都得到反馈。 |
-
-我的原创软件项目默认采用 [MIT License](./LICENSE)。欢迎使用、修改和分享，记得保留版权声明和许可文本。
+I release my original software under the [MIT License](./LICENSE).
